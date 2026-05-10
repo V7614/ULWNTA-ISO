@@ -1,2 +1,4 @@
 # ULWNTA-ISO
 ULWNTA (Useful Legacy Windows NT Apps) is an All in One Disc Image FIle with apps for making old systems like Windows XP, Windows Vista, and Windows 7 usable again in modern times (as of this release, 2026).
+It includes Mercury version ESR 115 (Firefox fork for Windows 7 x64) (https://thorium.rocks/mercury), Supermium (Chromium fork for Windows XP and higher (both x86 and x64 versions are included)) (https://win32subsystem.live/supermium/), InfraRecorder (Also used to make this ISO btw!) (https://github.com/RonitGit01/Infra-Recorder), and Legacy Update (Windows Update Installer for Windows 2000 to 7) (https://legacyupdate.net/)
+Thank you to all the great people who made all these apps! For more info on these apps, please visit their official websites! You need to install one of the browsers here or your own to open most of these links as Internet Explorer isn't all that useful now...
